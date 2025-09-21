@@ -44,7 +44,11 @@ Domain Name System (DNS)
 - Network protocol framework that uses 7 layers 
 - The layers define the different stages that data goes through to travel from one device to another over a network
 
-
+Wireshark
+- popular tool for “capturing” network traffic. (also called sniffing)
+- Captures all traffic to and from local host 
+- Will parse packet “headers” and display the info in an organized way 
+- Can filter results to show specific sessions, protocols, hosts, etc. 
 
 
 
