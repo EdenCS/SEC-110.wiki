@@ -108,5 +108,14 @@ Digital Certificates
 
       -Systems exchange certificates or public keys using SSL/TLS to establish an encrypted connection
 
+Hash Functions
+
+    -An algorithm that computes a fixed-bit-length string from a block of data and used to test the integrity of a file
+
+        -Popular hashing algorithms:
+          -MD5 – creates 128-bit message digest
+          -SHA-1: Creates 160-bit message digest
+          -SHA-2: 256 and 512-bit message digests
+
 
 
