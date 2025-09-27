@@ -1,7 +1,9 @@
 Cryptography
+
    -The art of writing and solving codes
 
 Cryptology
+
    -The study of cryptography
 
 Cipher
