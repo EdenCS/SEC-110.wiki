@@ -96,10 +96,17 @@ Asymmetric Encryption
       -Any message encrypted using the public key can only be decrypted by the matching private key. 
 
       -Any message encrypted using the private key can only be decrypted by the matching public key. 
+
+
 Digital Certificates
+
    -A digital certificate is an electronic file that verifies the identity of of a user, device, or website.
+
       -Contains the public key for the connection
+
       -Signed by a certificate authority (a trusted source for creating and issuing certificates)
+
       -Systems exchange certificates or public keys using SSL/TLS to establish an encrypted connection
+
 
 
