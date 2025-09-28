@@ -105,7 +105,7 @@ Digital Certificates
 
       - Signed by a certificate authority (a trusted source for creating and issuing certificates)
 
-      -Systems exchange certificates or public keys using SSL/TLS to establish an encrypted connection
+      - Systems exchange certificates or public keys using SSL/TLS to establish an encrypted connection
 
 Hash Functions
 
